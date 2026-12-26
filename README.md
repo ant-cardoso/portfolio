@@ -25,8 +25,6 @@ Jogo inspirado no Bad Ice-Cream, escrito em C para Minix, com programação de b
 - **Periféricos:** teclado, rato e placa gráfica
 - **O meu contributo:** trabalhei um pouco em todas as partes, com mais foco na máquina de estados do jogo e no controlo de colisões e na criação de obstáculos
  
-![Captura de ecrã do Stack Attack](imagens/stack-attack.png)
- 
 ### What's for dinner? · Engenharia de Software
  
 Despensa digital que sugere o que cozinhar com base no que há em casa e ajuda a reduzir o desperdício alimentar.
