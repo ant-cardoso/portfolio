@@ -1,4 +1,4 @@
-# António Cardoso
+# António José Pinto Cardoso
  
 Estudante do 3.º ano da Licenciatura em Engenharia Informática e Computação na FEUP. Natural de Viseu, a estudar no Porto. Interesso-me especialmente por programação de baixo nível e cibersegurança.
  
@@ -14,83 +14,90 @@ Muitos dos meus projetos são trabalhos de cadeiras e estão em repositórios pr
  
 Plataforma web privada para os orfeonistas, com marcação de ensaios, reservas de salas, atividades, espetáculos e horários.
  
-- **Tecnologias:** Django
-- **Equipa:** [número de pessoas]
-- **O meu contributo:** [o que fazes: backend, base de dados, interface…]
+- **Linguagens e ferramentas:** Python, Django
+- **Equipa:** cerca de 8 pessoas
  
-### Jogo em Minix · Laboratório de Computadores
+### Stack Attack · Laboratório de Computadores
  
 Jogo inspirado no Bad Ice-Cream, escrito em C para Minix, com programação de baixo nível e controlo de periféricos.
  
-- **Tecnologias:** C, Minix
-- **O meu contributo:** [que periféricos usaste (teclado, rato, placa gráfica…) e o que programaste]
+- **Linguagens e ferramentas:** C, Minix
+- **Periféricos:** teclado, rato e placa gráfica
+- **O meu contributo:** trabalhei um pouco em todas as partes, com mais foco na máquina de estados do jogo e no controlo de colisões e na criação de obstáculos
  
-![Captura de ecrã do jogo](imagens/jogo.png)
+![Captura de ecrã do Stack Attack](imagens/stack-attack.png)
  
-### Aplicação em equipa · Engenharia de Software
+### What's for dinner? · Engenharia de Software
  
-Aplicação desenvolvida em equipa com métodos ágeis e com apoio de ferramentas de IA, como objetivo da cadeira.
+Despensa digital que sugere o que cozinhar com base no que há em casa e ajuda a reduzir o desperdício alimentar.
  
-- **Tecnologias:** Dart
-- **Método de trabalho:** [Scrum, sprints, quadro de tarefas, histórias de utilizador…]
-- **O meu contributo:** [o teu papel na equipa]
+- Recomendações de refeições a partir dos alimentos que tens na despensa
+- Controlo dos prazos de validade
+- Leitura de códigos de barras, que adiciona logo os produtos à despensa
+- Listas de compras, que também se geram automaticamente a partir de quantidades mínimas definidas
+- **Linguagens e ferramentas:** Dart
+- **Método de trabalho:** métodos ágeis, com Scrum, sprints e histórias de utilizador
+- **O meu contributo:** fui o Scrum Master da equipa
  
-### Aplicação web · Laboratório de Bases de Dados e Aplicações Web
+### Raydeeoh · Laboratório de Bases de Dados e Aplicações Web
  
-Aplicação web completa com base de dados relacional.
+Rede social baseada em música e críticas (reviews).
  
-- **Tecnologias:** [PostgreSQL, Laravel…]
-- **O meu contributo:** [o que fizeste]
+- **Linguagens e ferramentas:** PHP, Laravel, Reverb, PostgreSQL
+- **O meu contributo:** do esquema da base de dados à interface, incluindo as notificações em tempo real com Reverb
  
-### Site dinâmico · Linguagens e Tecnologias Web
+### Kinetic · Linguagens e Tecnologias Web
  
-Site dinâmico com HTML, CSS, JavaScript, PHP e SQLite.
+Site de um ginásio fictício, totalmente funcional e com base de dados. Permite reservar treinos com personal trainers, aulas e equipamento, e inscrever-se em sessões.
  
-- **O meu contributo:** [o que fizeste]
+- **Linguagens e ferramentas:** HTML, CSS, JavaScript, PHP, SQLite
+- **O meu contributo:** trabalhei um pouco em todas as partes, com mais foco nos perfis de utilizador, nas reservas e na interface
  
-### Aplicação em Java · Laboratório de Desenho e Teste de Software
+### Ouroboros · Laboratório de Desenho e Teste de Software
  
-Aplicação em Java com padrões de desenho e testes unitários.
+Jogo em Java parecido com o Snake, com obstáculos que se movem, vários níveis, pontuação e power-ups.
  
-- **Tecnologias:** Java, JUnit, Mockito
-- **Padrões de desenho usados:** [quais]
-- **O meu contributo:** [o que fizeste]
+- **Linguagens e ferramentas:** Java, JUnit, Mockito
+- **Padrões de desenho:** Strategy, State, MVC, Builder, Factory, Element e Game Loop
+- **O meu contributo:** movimentação dos objetos, power-ups e alguns dos níveis
  
-### Algoritmos de grafos · Desenho de Algoritmos
+### Dois projetos de algoritmos · Desenho de Algoritmos
  
-Algoritmos de grafos e otimização em C++.
+- **Linguagens e ferramentas:** C++
+- **Alocação de revisores de artigos científicos:** problema resolvido com grafos de fluxo.
+- **Alocação de registos em compiladores:** análise de código assembly, com *webs*, para decidir que variáveis ficam em registos.
  
-- **Problema resolvido:** [em uma frase]
+### Base de dados de filmes e críticas · Bases de Dados
  
-### Base de dados relacional · Bases de Dados
+Base de dados de filmes e críticas (reviews), ao estilo do IMDb.
  
-Modelação e implementação de uma base de dados relacional em SQL.
- 
-- **O meu contributo:** [o que fizeste: modelo, consultas…]
+- **Linguagens e ferramentas:** SQL, SQLite
+- **O meu contributo:** o esquema da base de dados, a análise de dependências funcionais e de BCNF, e o esquema e o povoamento (populate) em código
  
 ### Interfaces e usabilidade · Interação Pessoa-Computador
  
 Desenho de interfaces com protótipos e testes de usabilidade.
  
-- **O meu contributo:** [o que fizeste]
+- **Linguagens e ferramentas:** Figma, Maze
+- **O meu contributo:** recolha de informação, criação dos protótipos e análise dos resultados
  
-### Redes de Computadores
+### Protocolo de porta série e FTP · Redes de Computadores
  
-Trabalho laboratorial em C.
+Dois projetos:
  
-- **O que fiz:** [em uma frase: protocolo, aplicação…]
+- **Protocolo de porta série:** implementação do protocolo para partilhar um ficheiro entre dois computadores, um recetor (RX) e um emissor (TX).
+- **FTP:** configuração de uma rede com três computadores e um router para uma ligação FTP, e código para descarregar ficheiros por FTP.
+- **Linguagens e ferramentas:** C
  
-### Aplicação em C++ · Programação
+### Manipulação de imagens · Programação
  
-Aplicação em C++ com programação orientada a objetos.
+Programa em C++ para manipular imagens.
  
-- **O meu contributo:** [o que fizeste]
+- **Linguagens e ferramentas:** C++
  
 ### Projeto FEUP
  
-Projeto de equipa do 1.º ano, de trabalho em grupo e comunicação de resultados.
- 
-- **O tema do projeto:** [qual foi]
+Relatório em equipa, no 1.º ano, sobre algoritmos genéticos. Não houve implementação: o objetivo era aprender a escrever relatórios técnicos.
  
 ---
  
@@ -102,4 +109,5 @@ Projeto de equipa do 1.º ano, de trabalho em grupo e comunicação de resultado
 ## Para além do código
  
 Faço parte do Orfeão Universitário do Porto e da Associação Musicando, em Viseu. Toco guitarra, guitarra portuguesa, bandolim e cavaquinho.
+Também dou aulas de guitarra e formação musical numa universidade sénior.
  
